@@ -1,0 +1,10 @@
+{
+  "name": "PLANTRIPGO",
+  "description": "Bespoke luxury travel itineraries crafted by artisan AI. Experience high-end planning with minimal transit and heritage export features.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
